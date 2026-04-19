@@ -2,15 +2,15 @@
 <div class="wp-block-group medlaw-topbar-shell" style="padding-top:10px;padding-right:24px;padding-bottom:10px;padding-left:24px">
   <!-- wp:group {"className":"medlaw-topbar-row","layout":{"type":"flex","justifyContent":"space-between","flexWrap":"nowrap","verticalAlignment":"center"}} -->
   <div class="wp-block-group medlaw-topbar-row">
-    <!-- wp:html -->
+    <!-- wp:paragraph {"className":"medlaw-topbar-eyebrow"} -->
     <p class="medlaw-topbar-eyebrow">Medical-legal information and case support</p>
-    <!-- /wp:html -->
+    <!-- /wp:paragraph -->
 
     <!-- wp:group {"className":"medlaw-topbar-meta","layout":{"type":"flex","justifyContent":"right","flexWrap":"nowrap","verticalAlignment":"center"}} -->
     <div class="wp-block-group medlaw-topbar-meta">
-      <!-- wp:html -->
+      <!-- wp:paragraph {"className":"medlaw-topbar-contact"} -->
       <p class="medlaw-topbar-contact"><a href="mailto:info@medlaw.com">info@medlaw.com</a><span class="medlaw-topbar-dot" aria-hidden="true">•</span><span>Response within one business day</span></p>
-      <!-- /wp:html -->
+      <!-- /wp:paragraph -->
       <!-- wp:shortcode -->
       [medlaw_language_switcher]
       <!-- /wp:shortcode -->
@@ -25,15 +25,26 @@
 <div class="wp-block-group medlaw-header-shell" style="padding-top:14px;padding-right:24px;padding-bottom:14px;padding-left:24px">
   <!-- wp:group {"className":"medlaw-header-row","layout":{"type":"flex","justifyContent":"space-between","flexWrap":"nowrap","verticalAlignment":"center"}} -->
   <div class="wp-block-group medlaw-header-row">
-    <!-- wp:html -->
-    <div class="medlaw-brand-lockup">
-      <a class="medlaw-brand-link" href="/" aria-label="MedLaw home">
-        <img class="medlaw-brand-mark" src="/wp-content/themes/medlaw/assets/brand/medlaw-mark-outline.svg" alt="" width="54" height="54" aria-hidden="true" />
-        <img class="medlaw-brand-wordmark" src="/wp-content/themes/medlaw/assets/brand/medlaw-wordmark-inline.png" alt="MedLaw" width="920" height="210" decoding="async" />
-      </a>
+    <!-- wp:group {"className":"medlaw-brand-lockup","layout":{"type":"constrained"}} -->
+    <div class="wp-block-group medlaw-brand-lockup">
+      <!-- wp:group {"className":"medlaw-brand-link","layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"center"}} -->
+      <div class="wp-block-group medlaw-brand-link">
+        <!-- wp:image {"sizeSlug":"full","linkDestination":"custom","href":"/","className":"medlaw-brand-mark"} -->
+        <figure class="wp-block-image size-full medlaw-brand-mark"><a href="/"><img src="/wp-content/themes/medlaw/assets/brand/medlaw-mark-outline.svg" alt="" /></a></figure>
+        <!-- /wp:image -->
+
+        <!-- wp:image {"sizeSlug":"full","linkDestination":"custom","href":"/","className":"medlaw-brand-wordmark"} -->
+        <figure class="wp-block-image size-full medlaw-brand-wordmark"><a href="/"><img src="/wp-content/themes/medlaw/assets/brand/medlaw-wordmark-inline.png" alt="MedLaw" /></a></figure>
+        <!-- /wp:image -->
+      </div>
+      <!-- /wp:group -->
+
+      <!-- wp:paragraph {"className":"medlaw-brand-subline"} -->
       <p class="medlaw-brand-subline">LEGAL REVIEW &amp; CASE SUPPORT</p>
+      <!-- /wp:paragraph -->
     </div>
-    <!-- /wp:html -->
+    <!-- /wp:group -->
+
     <!-- wp:navigation {"className":"medlaw-main-nav","layout":{"type":"flex","justifyContent":"center","flexWrap":"nowrap"},"overlayMenu":"never"} -->
     <!-- wp:navigation-link {"label":"Home","type":"custom","url":"/"} /-->
     <!-- wp:navigation-link {"label":"Products","type":"custom","url":"/product/"} /-->
@@ -43,9 +54,10 @@
     <!-- wp:navigation-link {"label":"Updates","type":"custom","url":"/update/"} /-->
     <!-- wp:navigation-link {"label":"About","type":"custom","url":"/about/"} /-->
     <!-- /wp:navigation -->
-    <!-- wp:html -->
+
+    <!-- wp:paragraph {"className":"medlaw-header-cta-wrap"} -->
     <p class="medlaw-header-cta-wrap"><a class="medlaw-header-cta" href="/case-review/">Free Case Review</a></p>
-    <!-- /wp:html -->
+    <!-- /wp:paragraph -->
   </div>
   <!-- /wp:group -->
 </div>

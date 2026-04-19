@@ -20,3 +20,4 @@ wp-content/mu-plugins/*
 !wp-content/mu-plugins/medlaw-core-loader.php
 !wp-content/mu-plugins/medlaw-core/
 !wp-content/mu-plugins/medlaw-core/**
+/key

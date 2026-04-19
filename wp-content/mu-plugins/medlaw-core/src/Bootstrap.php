@@ -23,6 +23,8 @@ final class Bootstrap
         add_action('init', array(NoIndex::class, 'register'));
         add_action('init', array(FormBlock::class, 'register'));
         add_action('init', array(I18nWorkflow::class, 'register'));
+        add_action('init', array(SeoBaseline::class, 'register'));
+        add_action('init', array(ContentMap::class, 'register'));
         PolylangBridge::register();
         add_action('add_meta_boxes', array(AdminMeta::class, 'register_meta_boxes'));
         add_action('save_post', array(AdminMeta::class, 'save_meta_boxes'));

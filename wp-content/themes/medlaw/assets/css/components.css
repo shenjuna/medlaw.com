@@ -113,6 +113,10 @@ body {
   text-decoration: none;
 }
 
+.medlaw-brand-link .wp-block-image {
+  margin: 0;
+}
+
 .medlaw-brand-mark {
   width: 54px;
   height: 54px;
@@ -1754,7 +1758,7 @@ body {
 }
 
 .medlaw-site-footer {
-  margin-top: clamp(2rem, 4vw, 3.2rem);
+  margin-top: clamp(0.8rem, 1.8vw, 1.3rem);
   background: #1b2b45;
   color: #ffffff;
   border-radius: 0 !important;
@@ -1768,7 +1772,7 @@ body {
 .medlaw-footer-main {
   display: grid;
   grid-template-columns: minmax(260px, 1.05fr) minmax(220px, 0.88fr) minmax(260px, 1fr);
-  gap: clamp(1.4rem, 2.6vw, 2.25rem);
+  gap: clamp(0.46rem, 0.9vw, 0.78rem);
   align-items: start;
 }
 
@@ -1782,25 +1786,29 @@ body {
 
 .medlaw-footer-brand {
   display: grid;
-  gap: 0.85rem;
+  gap: 0.24rem;
   align-content: start;
 }
 
 .medlaw-footer-brand-identity {
   display: flex;
   align-items: flex-start;
-  gap: 0.9rem;
+  gap: 0.7rem;
+}
+
+.medlaw-footer-brand-identity .wp-block-image {
+  margin: 0;
 }
 
 .medlaw-footer-brand-mark {
-  width: 3.25rem;
-  height: 3.25rem;
+  width: 2.65rem;
+  height: 2.65rem;
   flex: 0 0 auto;
 }
 
 .medlaw-footer-brand-lockup {
   display: grid;
-  gap: 0.2rem;
+  gap: 0.1rem;
   align-content: start;
 }
 
@@ -1808,13 +1816,13 @@ body {
   margin: 0;
   color: #ffffff;
   font-family: var(--wp--preset--font-family--editorial-serif);
-  font-size: clamp(1.68rem, 2.2vw, 2.15rem);
+  font-size: clamp(1.32rem, 1.8vw, 1.66rem);
   line-height: 1.08;
 }
 
 .medlaw-footer-subtitle {
   margin: 0;
-  font-size: 0.82rem;
+  font-size: 0.7rem;
   font-weight: 700;
   letter-spacing: 0.14em;
   text-transform: uppercase;
@@ -1823,34 +1831,26 @@ body {
 
 .medlaw-footer-tagline {
   margin: 0;
-  max-width: 24rem;
+  max-width: 21rem;
   color: rgba(255, 255, 255, 0.83);
-  font-size: 0.99rem;
-  line-height: 1.62;
-}
-
-.medlaw-footer-description {
-  margin: 0;
-  max-width: 26rem;
-  color: rgba(255, 255, 255, 0.91);
-  font-size: 1.03rem;
-  line-height: 1.74;
+  font-size: 0.8rem;
+  line-height: 1.26;
 }
 
 .medlaw-footer-cta-wrap {
-  margin: 0.35rem 0 0;
+  margin: 0.02rem 0 0;
 }
 
 .medlaw-footer-cta {
   display: inline-block;
   background: #c9302c;
   border: 1px solid #c9302c;
-  border-radius: 10px;
+  border-radius: 9px;
   color: #ffffff;
-  font-size: 1.03rem;
+  font-size: 0.82rem;
   font-weight: 700;
   line-height: 1;
-  padding: 14px 26px;
+  padding: 9px 14px;
   text-decoration: none;
   transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
 }
@@ -1863,12 +1863,12 @@ body {
 }
 
 .medlaw-footer-heading {
-  margin: 0 0 1rem;
+  margin: 0 0 0.38rem;
   color: rgba(255, 255, 255, 0.79);
   font-family: var(--wp--preset--font-family--interface-sans);
-  font-size: 0.84rem;
+  font-size: 0.72rem;
   font-weight: 700;
-  letter-spacing: 0.12em;
+  letter-spacing: 0.1em;
   line-height: 1.2;
   text-transform: uppercase;
 }
@@ -1878,14 +1878,20 @@ body {
   margin: 0;
   padding: 0;
   display: grid;
-  gap: 0.65rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.2rem 0.72rem;
+}
+
+.medlaw-footer-menu li {
+  margin: 0;
+  padding: 0;
 }
 
 .medlaw-footer-menu a {
   color: rgba(255, 255, 255, 0.94);
-  font-size: 1rem;
+  font-size: 0.8rem;
   font-weight: 500;
-  line-height: 1.56;
+  line-height: 1.15;
   text-decoration: none;
   transition: color 0.16s ease;
 }
@@ -1899,27 +1905,28 @@ body {
 
 .medlaw-footer-contact-list {
   display: grid;
-  gap: 0.95rem;
+  gap: 0.34rem;
 }
 
 .medlaw-footer-contact-item {
   margin: 0;
   display: grid;
-  row-gap: 0.12rem;
+  row-gap: 0.01rem;
 }
 
 .medlaw-footer-contact-label {
   font-family: var(--wp--preset--font-family--interface-sans);
-  font-size: 0.84rem;
+  font-size: 0.7rem;
   font-weight: 700;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.07em;
   text-transform: uppercase;
   color: rgba(255, 255, 255, 0.75);
 }
 
 .medlaw-footer-contact-value {
   color: rgba(255, 255, 255, 0.94);
-  line-height: 1.62;
+  font-size: 0.8rem;
+  line-height: 1.2;
   text-decoration: none;
   overflow-wrap: anywhere;
 }
@@ -1931,25 +1938,25 @@ a.medlaw-footer-contact-value:focus-visible {
 }
 
 .medlaw-footer-divider {
-  margin: clamp(2rem, 3vw, 2.5rem) 0 0;
+  margin: clamp(0.52rem, 0.9vw, 0.72rem) 0 0;
   border-top: 1px solid rgba(255, 255, 255, 0.14);
 }
 
 .medlaw-footer-legal {
   display: grid;
   grid-template-columns: minmax(0, 1.18fr) auto;
-  gap: 1.75rem;
+  gap: 0.45rem;
   align-items: start;
-  padding-top: 1.7rem;
+  padding-top: 0.45rem;
 }
 
 .medlaw-footer-disclaimer h4 {
-  margin: 0 0 0.65rem;
+  margin: 0 0 0.2rem;
   color: rgba(255, 255, 255, 0.76);
   font-family: var(--wp--preset--font-family--interface-sans);
-  font-size: 0.84rem;
+  font-size: 0.72rem;
   font-weight: 700;
-  letter-spacing: 0.12em;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
 }
 
@@ -1957,17 +1964,17 @@ a.medlaw-footer-contact-value:focus-visible {
 .medlaw-footer-meta p {
   margin: 0;
   color: rgba(255, 255, 255, 0.82);
-  font-size: 0.96rem;
-  line-height: 1.72;
+  font-size: 0.74rem;
+  line-height: 1.2;
 }
 
 .medlaw-footer-disclaimer p + p {
-  margin-top: 0.65rem;
+  margin-top: 0.1rem;
 }
 
 .medlaw-footer-meta {
   display: grid;
-  gap: 0.75rem;
+  gap: 0.2rem;
   justify-items: end;
   text-align: right;
 }
@@ -1976,12 +1983,19 @@ a.medlaw-footer-contact-value:focus-visible {
   display: flex;
   flex-wrap: wrap;
   justify-content: flex-end;
-  gap: 0.85rem 1rem;
+  gap: 0.2rem 0.45rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.medlaw-footer-legal-links li {
+  margin: 0;
 }
 
 .medlaw-footer-legal-links a {
   color: #ffffff;
-  font-size: 0.95rem;
+  font-size: 0.72rem;
   font-weight: 500;
   text-decoration: underline;
   text-decoration-color: rgba(255, 255, 255, 0.28);
@@ -2001,6 +2015,10 @@ a.medlaw-footer-contact-value:focus-visible {
 
   .medlaw-footer-brand {
     grid-column: 1 / -1;
+  }
+
+  .medlaw-footer-menu {
+    grid-template-columns: 1fr;
   }
 }
 

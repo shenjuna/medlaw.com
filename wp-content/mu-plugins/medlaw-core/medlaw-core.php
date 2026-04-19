@@ -24,6 +24,8 @@ require_once MEDLAW_CORE_PATH . '/src/AdminMeta.php';
 require_once MEDLAW_CORE_PATH . '/src/Query.php';
 require_once MEDLAW_CORE_PATH . '/src/Cache.php';
 require_once MEDLAW_CORE_PATH . '/src/I18nWorkflow.php';
+require_once MEDLAW_CORE_PATH . '/src/SeoBaseline.php';
+require_once MEDLAW_CORE_PATH . '/src/ContentMap.php';
 require_once MEDLAW_CORE_PATH . '/src/PolylangBridge.php';
 require_once MEDLAW_CORE_PATH . '/src/Routes.php';
 require_once MEDLAW_CORE_PATH . '/src/CaseReview/Migration.php';
