@@ -1,0 +1,91 @@
+[
+  {
+    "task_id": "T-0701",
+    "title": "所有主题字符串 i18n 化",
+    "dependency_status": "base bilingual routing available",
+    "inferred_status": "needs_fix",
+    "evidence": [
+      "Chinese homepage screenshot still shows English hero and CTA copy",
+      "front-page patterns contain hardcoded English strings in hero-editorial.php and case-review-teaser.php"
+    ]
+  },
+  {
+    "task_id": "T-0703",
+    "title": "集成 WPML/Polylang 并验证内容映射",
+    "dependency_status": "satisfied",
+    "inferred_status": "done",
+    "evidence": [
+      "Local / and /zh/ routes return 200",
+      "Language switcher renders EN/ZH links and current-language state",
+      "reports/seo-i18n/2026-04-18T13-17-04-969Z/seo-i18n-report.md"
+    ]
+  },
+  {
+    "task_id": "T-0704",
+    "title": "语言切换组件（Header+Footer）",
+    "dependency_status": "satisfied",
+    "inferred_status": "done",
+    "evidence": [
+      "Screenshots show visible EN/ZH switcher on /, /zh/, and /case-review/",
+      "SEO+i18n verification confirms visible switcher and current-language marker"
+    ]
+  },
+  {
+    "task_id": "T-0706",
+    "title": "建立翻译审校流程与状态字段",
+    "dependency_status": "partially satisfied",
+    "inferred_status": "needs_fix",
+    "evidence": [
+      "Routing and metadata work, but front-page content parity is incomplete on /zh/",
+      "Public bilingual acceptance for core pages is not yet met"
+    ]
+  },
+  {
+    "task_id": "T-0707",
+    "title": "hreflang 与 canonical 策略实现",
+    "dependency_status": "satisfied",
+    "inferred_status": "done",
+    "evidence": [
+      "functions.php no longer emits duplicate/conflicting alternates when Polylang is active",
+      "reports/seo-i18n/2026-04-18T13-17-04-969Z/seo-i18n-report.md passed 15/15"
+    ]
+  },
+  {
+    "task_id": "T-0803",
+    "title": "可访问性审计（键盘/ARIA/对比度/lang）",
+    "dependency_status": "satisfied",
+    "inferred_status": "done",
+    "evidence": [
+      "reports/qa/2026-04-18T13-17-36-587Z/qa-report.md passed a11y section 4/4",
+      "HTML lang attribute validated in seo-i18n verification"
+    ]
+  },
+  {
+    "task_id": "T-0804",
+    "title": "SEO 审计（title/meta/schema/hreflang/internal links）",
+    "dependency_status": "satisfied",
+    "inferred_status": "done",
+    "evidence": [
+      "QA and SEO+i18n scripts were strengthened and rerun successfully",
+      "Home and zh-home screenshots plus page-audit.json were captured for this run"
+    ]
+  },
+  {
+    "task_id": "T-0902",
+    "title": "Lightsail SSH 迁移发布与 smoke test",
+    "dependency_status": "blocked by missing production access",
+    "inferred_status": "blocked",
+    "evidence": [
+      "No production domain, SSH host/IP, or deploy path available in repo context"
+    ]
+  },
+  {
+    "task_id": "T-0903",
+    "title": "上线后 72h 监控",
+    "dependency_status": "blocked by T-0902",
+    "inferred_status": "blocked",
+    "evidence": [
+      "Monitoring cannot start until real production deployment occurs"
+    ]
+  }
+]

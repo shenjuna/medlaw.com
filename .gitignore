@@ -1,0 +1,22 @@
+.DS_Store
+requirement/.DS_Store
+node_modules/
+reports/
+
+# WordPress runtime/generated content
+wp-content/plugins/
+wp-content/uploads/
+wp-content/upgrade/
+wp-content/cache/
+wp-content/index.php
+
+# Keep only custom theme
+wp-content/themes/*
+!wp-content/themes/medlaw/
+!wp-content/themes/medlaw/**
+
+# Keep only custom mu-plugins
+wp-content/mu-plugins/*
+!wp-content/mu-plugins/medlaw-core-loader.php
+!wp-content/mu-plugins/medlaw-core/
+!wp-content/mu-plugins/medlaw-core/**

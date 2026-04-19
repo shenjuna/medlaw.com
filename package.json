@@ -1,0 +1,17 @@
+{
+  "name": "medlaw-qa",
+  "private": true,
+  "version": "0.1.0",
+  "description": "QA automation for MedLaw WordPress stack",
+  "scripts": {
+    "qa:run": "node tests/qa/run-all.mjs",
+    "qa:perf": "node tests/qa/perf-baseline.mjs",
+    "qa:uat": "node tests/qa/uat-run.mjs",
+    "qa:seo-i18n": "node tests/qa/seo-i18n-verify.mjs",
+    "qa:security": "node tests/security/run-security-audit.mjs",
+    "qa:screenshots": "node scripts/qa/capture-ui-revamp.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.59.1"
+  }
+}

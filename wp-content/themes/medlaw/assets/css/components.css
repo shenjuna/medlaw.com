@@ -1,0 +1,2021 @@
+.medlaw-page-wrap {
+  max-width: var(--container-wide);
+  margin: 0 auto;
+}
+
+body {
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+:where(.wp-site-blocks) p,
+:where(.wp-site-blocks) li,
+:where(.wp-site-blocks) .wp-block-post-excerpt__excerpt {
+  font-size: clamp(1.1rem, 0.28vw + 1.02rem, 1.22rem);
+}
+
+.medlaw-topbar-shell {
+  background: #c5312b;
+  color: #ffffff;
+  border-bottom: 1px solid #a8241f;
+}
+
+.medlaw-topbar-row {
+  max-width: var(--container-wide);
+  margin: 0 auto;
+  gap: 12px;
+  width: 100%;
+}
+
+.medlaw-topbar-eyebrow {
+  margin: 0;
+  color: #ffffff;
+  font-size: clamp(0.84rem, 0.85vw, 0.96rem);
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  line-height: 1.25;
+}
+
+.medlaw-topbar-meta {
+  min-width: 0;
+  gap: 12px;
+}
+
+.medlaw-topbar-contact {
+  margin: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: rgba(255, 255, 255, 0.92);
+  font-size: clamp(0.8rem, 0.82vw, 0.92rem);
+  font-weight: 500;
+  line-height: 1.25;
+  white-space: nowrap;
+}
+
+.medlaw-topbar-contact a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.medlaw-topbar-contact a:hover,
+.medlaw-topbar-contact a:focus-visible {
+  text-decoration: underline;
+}
+
+.medlaw-topbar-dot {
+  opacity: 0.78;
+}
+
+.medlaw-topbar-shell .medlaw-lang-switcher {
+  gap: 6px;
+}
+
+.medlaw-topbar-shell .medlaw-lang-link {
+  border-color: rgba(255, 255, 255, 0.45);
+  color: #ffffff;
+  background: transparent;
+  padding: 3px 10px;
+  font-size: 0.72rem;
+}
+
+.medlaw-topbar-shell .medlaw-lang-link.is-current {
+  border-color: #ffffff;
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.medlaw-header-shell {
+  border-bottom: 1px solid #dce2ea;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(4px);
+}
+
+.medlaw-header-row {
+  max-width: var(--container-wide);
+  margin: 0 auto;
+  gap: clamp(14px, 1.5vw, 24px);
+  width: 100%;
+}
+
+.medlaw-brand-lockup {
+  flex: 0 0 auto;
+  min-width: 278px;
+  margin: 0;
+  line-height: 1.1;
+}
+
+.medlaw-brand-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+}
+
+.medlaw-brand-mark {
+  width: 54px;
+  height: 54px;
+  flex: 0 0 54px;
+}
+
+.medlaw-brand-wordmark {
+  width: clamp(220px, 18vw, 310px);
+  height: auto;
+  display: block;
+}
+
+.medlaw-brand-subline {
+  margin: 4px 0 0 68px;
+  color: #1f2b3a;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  white-space: nowrap;
+}
+
+.medlaw-main-nav {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.medlaw-main-nav .wp-block-navigation__container {
+  flex-wrap: nowrap !important;
+  justify-content: center;
+  gap: clamp(14px, 1.25vw, 24px);
+}
+
+.medlaw-main-nav .wp-block-navigation__container > .wp-block-navigation-item {
+  position: relative;
+  padding: 0 2px;
+}
+
+.medlaw-main-nav .wp-block-navigation__container > .wp-block-navigation-item + .wp-block-navigation-item::before {
+  content: "";
+  position: absolute;
+  left: calc(-1 * clamp(8px, 0.7vw, 12px));
+  top: 50%;
+  width: 1px;
+  height: 22px;
+  transform: translateY(-50%);
+  background: linear-gradient(180deg, transparent 0%, #cad4e3 18%, #cad4e3 82%, transparent 100%);
+}
+
+.medlaw-main-nav .wp-block-navigation-item__content {
+  color: #233445;
+  font-size: clamp(1.03rem, 1.06vw, 1.18rem);
+  font-weight: 700;
+  letter-spacing: 0.005em;
+  line-height: 1.2;
+  padding: 4px 0;
+  text-decoration: none;
+  white-space: nowrap;
+  border-bottom: 2px solid transparent;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.medlaw-main-nav .wp-block-navigation-item__content:hover,
+.medlaw-main-nav .wp-block-navigation-item__content:focus-visible {
+  color: #0f4f9a;
+  border-bottom-color: #0f4f9a;
+}
+
+.medlaw-header-cta-wrap {
+  margin: 0;
+  flex: 0 0 auto;
+}
+
+.medlaw-header-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0 24px;
+  border-radius: 10px;
+  background: #c5312b;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 0.95rem;
+  letter-spacing: 0.01em;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+  white-space: nowrap;
+}
+
+.medlaw-header-cta:hover,
+.medlaw-header-cta:focus-visible {
+  background: #ad2722;
+  transform: translateY(-1px);
+}
+
+.medlaw-hero-editorial {
+  position: relative;
+  background:
+    radial-gradient(circle at 14% 20%, rgba(34, 92, 167, 0.11), transparent 46%),
+    linear-gradient(145deg, rgba(255, 255, 255, 0.98), rgba(241, 247, 255, 0.9));
+  border: 1px solid #d4dce7;
+  border-radius: 16px;
+  padding-right: clamp(1.1rem, 2vw, 2rem) !important;
+  padding-left: clamp(1.1rem, 2vw, 2rem) !important;
+}
+
+.medlaw-hero-content-row {
+  align-items: stretch !important;
+  gap: clamp(1rem, 2vw, 2rem);
+}
+
+.medlaw-hero-primary {
+  margin: 0;
+  display: flex;
+}
+
+.medlaw-hero-media {
+  margin: 0;
+  width: 100%;
+}
+
+.medlaw-hero-media img {
+  width: 100%;
+  height: 100%;
+  border-radius: 14px;
+  border: 1px solid #c9d8eb;
+  min-height: 430px;
+  object-fit: cover;
+  box-shadow: 0 8px 20px rgba(15, 59, 110, 0.12);
+  background: #eaf2fd;
+}
+
+.medlaw-hero-secondary {
+  min-width: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0.9rem;
+  min-height: 430px;
+  padding-top: 0;
+}
+
+.medlaw-hero-eyebrow {
+  margin: 0;
+  color: #1d3f70;
+  text-transform: uppercase;
+  letter-spacing: 0.11em;
+  font-size: 0.79rem;
+  font-weight: 700;
+}
+
+.medlaw-hero-title {
+  margin: 0;
+  max-width: none;
+  font-size: clamp(2.2rem, 2.8vw, 3.25rem);
+  letter-spacing: -0.01em;
+  line-height: 1.08;
+}
+
+.medlaw-hero-secondary > p {
+  margin: 0;
+  max-width: 48ch;
+  color: #283a4d;
+}
+
+.medlaw-hero-proof-list {
+  margin: 0 auto 0 0;
+  padding-left: 1.1rem;
+  max-width: 46ch;
+  display: grid;
+  gap: 0.55rem;
+}
+
+.medlaw-hero-proof-list li {
+  color: #364a60;
+}
+
+.medlaw-hero-actions {
+  margin-top: auto !important;
+}
+
+.medlaw-intro-mission {
+  border-top: 1px solid #d5dce7;
+  border-bottom: 1px solid #d5dce7;
+}
+
+.medlaw-intro-mission > h2 {
+  margin: 0 0 0.75rem;
+  font-family: var(--wp--preset--font-family--interface-sans);
+  font-size: clamp(1.9rem, 2.2vw, 2.45rem);
+  font-weight: 800;
+  line-height: 1.15;
+}
+
+.medlaw-intro-callout {
+  margin: 0.8rem 0 1rem;
+  padding: 0.78rem 0.95rem;
+  border-left: 4px solid #b5312a;
+  background: rgba(181, 49, 42, 0.07);
+  color: #273a4d;
+  font-weight: 600;
+}
+
+.medlaw-home-toc {
+  margin-top: 1rem;
+  border-top: 2px dashed #b6a188;
+  padding-top: 0.85rem;
+}
+
+.medlaw-home-toc > h3 {
+  margin: 0 0 0.55rem;
+  font-family: var(--wp--preset--font-family--interface-sans);
+  font-size: clamp(1.28rem, 1.45vw, 1.5rem);
+  font-weight: 800;
+}
+
+.medlaw-home-toc ul {
+  margin: 0;
+  padding-left: 1.2rem;
+  display: grid;
+  gap: 0.3rem;
+}
+
+.medlaw-home-toc li {
+  color: #6f4f2b;
+  font-weight: 600;
+}
+
+.medlaw-home-toc a {
+  color: #6f4f2b;
+  text-decoration: none;
+}
+
+.medlaw-home-toc a:hover,
+.medlaw-home-toc a:focus-visible {
+  text-decoration: underline;
+}
+
+.medlaw-home-topics > h2,
+.medlaw-home-updates > h2,
+.medlaw-home-capabilities > h2 {
+  margin: 0 0 0.35rem;
+  font-family: var(--wp--preset--font-family--interface-sans);
+  font-size: clamp(1.8rem, 1.95vw, 2.25rem);
+  font-weight: 800;
+  line-height: 1.15;
+}
+
+.medlaw-home-topics > p,
+.medlaw-home-updates > p {
+  margin: 0 0 0.95rem;
+  color: #3a4f64;
+  max-width: 68ch;
+}
+
+.medlaw-home-topics .medlaw-api-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.medlaw-home-topics .medlaw-api-card {
+  border: 1px solid #d0d9e6;
+  border-radius: 12px;
+  padding: 18px 18px 16px;
+  background: #fbfcff;
+  box-shadow: 0 1px 0 rgba(17, 32, 52, 0.02);
+}
+
+.medlaw-home-topics .medlaw-api-card h3 {
+  margin-bottom: 0.35rem;
+  font-size: clamp(1.26rem, 1.2vw, 1.45rem);
+}
+
+.medlaw-home-topics .medlaw-api-card p {
+  margin-bottom: 0.45rem;
+}
+
+.medlaw-home-capabilities .wp-block-columns {
+  gap: 0.75rem;
+}
+
+.medlaw-capability-chip {
+  height: 100%;
+  border: 1px solid #d3dce8;
+  border-radius: 10px;
+  background: #ffffff;
+  padding: 13px 14px;
+}
+
+.medlaw-capability-chip p {
+  margin: 0;
+  font-weight: 600;
+  color: #233f63;
+}
+
+.medlaw-case-review-teaser {
+  background:
+    linear-gradient(140deg, rgba(255, 255, 255, 0.98), rgba(247, 250, 255, 0.86)),
+    #ffffff;
+  border-radius: 14px;
+}
+
+.medlaw-case-review-teaser .wp-block-heading {
+  margin: 0 0 0.6rem;
+}
+
+.medlaw-case-review-teaser-list {
+  margin: 0;
+  padding-left: 1.1rem;
+  display: grid;
+  gap: 0.3rem;
+  color: #3a4e63;
+}
+
+.medlaw-home-updates .medlaw-api-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.medlaw-home-updates .medlaw-api-card {
+  padding: 16px;
+  border: 1px solid #ced8e5;
+  border-radius: 11px;
+  background: #ffffff;
+  border-top: 4px solid #173f75;
+}
+
+.medlaw-home-updates .medlaw-api-card h3 {
+  font-size: clamp(1.1rem, 1.08vw, 1.24rem);
+}
+
+.single-med_topic .entry-content h2,
+.single-med_product .entry-content h2,
+.single-med_injury .entry-content h2,
+.single-med_litigation .entry-content h2,
+.single-med_update .entry-content h2 {
+  margin: 1.8rem 0 0.6rem;
+  font-family: var(--wp--preset--font-family--interface-sans);
+  font-size: clamp(1.9rem, 2.2vw, 2.6rem);
+  font-weight: 800;
+  line-height: 1.12;
+}
+
+.single-med_topic .entry-content h3,
+.single-med_product .entry-content h3,
+.single-med_injury .entry-content h3,
+.single-med_litigation .entry-content h3,
+.single-med_update .entry-content h3 {
+  margin: 1.2rem 0 0.45rem;
+  font-family: var(--wp--preset--font-family--interface-sans);
+  font-size: clamp(1.35rem, 1.7vw, 1.8rem);
+  font-weight: 700;
+}
+
+.single-med_topic .entry-content p,
+.single-med_product .entry-content p,
+.single-med_injury .entry-content p,
+.single-med_litigation .entry-content p,
+.single-med_update .entry-content p {
+  max-width: 72ch;
+  color: #2d4358;
+}
+
+.medlaw-surface {
+  background: #ffffff;
+  border: 1px solid #d4dae0;
+  border-radius: var(--radius-md);
+}
+
+.medlaw-reading {
+  max-width: var(--container-reading);
+}
+
+.medlaw-knowledge-page {
+  padding-top: clamp(1.2rem, 2vw, 2rem);
+}
+
+.medlaw-knowledge-layout {
+  gap: clamp(1.35rem, 2.4vw, 2.25rem);
+  align-items: flex-start !important;
+}
+
+.medlaw-knowledge-main {
+  min-width: 0;
+}
+
+.medlaw-knowledge-main > .wp-block-query-title,
+.medlaw-knowledge-main > .wp-block-post-title {
+  margin: 0 0 0.7rem;
+  font-family: var(--wp--preset--font-family--interface-sans);
+  font-size: clamp(2.35rem, 3.3vw, 3.15rem);
+  font-weight: 800;
+  line-height: 1.08;
+  letter-spacing: -0.01em;
+}
+
+.medlaw-knowledge-main .wp-block-query-title__prefix {
+  display: none;
+}
+
+.medlaw-knowledge-intro {
+  margin: 0 0 1.2rem;
+  color: #364657;
+  max-width: 72ch;
+  font-size: clamp(1.13rem, 0.42vw + 1.04rem, 1.28rem);
+}
+
+.medlaw-knowledge-list {
+  display: grid;
+  gap: clamp(0.95rem, 1.5vw, 1.2rem);
+}
+
+.medlaw-knowledge-card-grid .wp-block-post-template {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.05rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.medlaw-knowledge-card-grid .wp-block-post-template > li {
+  margin: 0 !important;
+  padding: 0;
+  display: flex;
+}
+
+.medlaw-knowledge-card-grid .wp-block-post-template > li > .wp-block-group {
+  width: 100%;
+}
+
+.medlaw-knowledge-card {
+  height: 100%;
+  border: 1px solid #d3ddeb;
+  border-radius: 14px;
+  background: #ffffff;
+  box-shadow: 0 4px 14px rgba(17, 53, 97, 0.05);
+  display: grid;
+  grid-template-rows: auto 1fr;
+  overflow: hidden;
+}
+
+.medlaw-knowledge-card-media {
+  min-height: 138px;
+  position: relative;
+  background:
+    radial-gradient(circle at 85% 20%, rgba(217, 231, 251, 0.92), transparent 45%),
+    linear-gradient(145deg, #ecf4ff, #dde9fa);
+  border-bottom: 1px solid #cedaeb;
+}
+
+.medlaw-knowledge-card-media::before {
+  content: "Featured Visual Slot";
+  position: absolute;
+  left: 14px;
+  bottom: 12px;
+  font-size: 0.78rem;
+  letter-spacing: 0.03em;
+  color: #5a7191;
+  font-weight: 600;
+  z-index: 1;
+}
+
+.medlaw-knowledge-card-media:has(img)::before {
+  content: "";
+}
+
+.medlaw-knowledge-card-image,
+.medlaw-knowledge-card-image a,
+.medlaw-knowledge-card-image img {
+  width: 100%;
+  height: 100%;
+}
+
+.medlaw-knowledge-card-image img {
+  display: block;
+  object-fit: cover;
+}
+
+.medlaw-knowledge-card-content {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0.48rem;
+  padding: 13px 14px 12px;
+}
+
+.medlaw-knowledge-card-kicker {
+  margin: 0;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #1f4f86;
+  font-weight: 700;
+}
+
+.medlaw-knowledge-card .wp-block-post-title {
+  margin: 0 !important;
+  font-size: clamp(1.28rem, 1.2vw, 1.56rem);
+  line-height: 1.22;
+  min-height: 2.46em;
+}
+
+.medlaw-knowledge-card .wp-block-post-title a {
+  color: #173b6b;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.medlaw-knowledge-card-date {
+  margin: 0 !important;
+  color: #5a6d82;
+  font-size: 0.9rem;
+  min-height: 1.35em;
+}
+
+.medlaw-knowledge-card .wp-block-post-excerpt {
+  margin: 0;
+  min-height: 70px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.medlaw-knowledge-card .wp-block-post-excerpt__excerpt {
+  margin: 0;
+  color: #2c4158;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.medlaw-knowledge-card .wp-block-post-excerpt__more-link {
+  margin-top: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border: 1px solid #1b5ca8;
+  background: #eff5ff;
+  border-radius: 999px;
+  color: #1b5ca8;
+  font-weight: 700;
+  padding: 7px 11px;
+  text-decoration: none;
+}
+
+.medlaw-knowledge-card .wp-block-post-excerpt__more-link::after {
+  content: "→";
+  font-size: 0.94rem;
+}
+
+.medlaw-knowledge-card .wp-block-post-excerpt__more-link:hover,
+.medlaw-knowledge-card .wp-block-post-excerpt__more-link:focus-visible {
+  background: #1b5ca8;
+  color: #ffffff;
+}
+
+.medlaw-knowledge-card-slot-grid {
+  margin-top: auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5rem;
+}
+
+.medlaw-archive-accent {
+  margin: 0 0 1rem;
+  padding: 0.2rem 0 0.55rem;
+}
+
+.medlaw-archive-accent-title {
+  margin: 0;
+  color: #1f4f86;
+  font-size: 0.83rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-weight: 700;
+}
+
+.medlaw-archive-accent-line {
+  margin: 0.45rem 0 0;
+  border-top: 1px solid #c3d4ea;
+  position: relative;
+}
+
+.medlaw-archive-accent-line::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: -2px;
+  width: 118px;
+  border-top: 3px solid #c5312b;
+}
+
+.medlaw-archive-accent-tags {
+  margin-top: 0.6rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.medlaw-archive-accent-tag {
+  margin: 0;
+  border: 1px solid #c3d5ee;
+  background: #f4f8ff;
+  border-radius: 999px;
+  color: #3d5c80;
+  font-size: 0.8rem;
+  line-height: 1;
+  padding: 8px 11px;
+}
+
+.medlaw-knowledge-card-grid-three .wp-block-post-template {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.medlaw-knowledge-card-slot {
+  margin: 0;
+  padding: 6px 8px;
+  border: 1px dashed #b9cdea;
+  border-radius: 8px;
+  background: #f5f9ff;
+  color: #34557c;
+  font-size: 0.76rem;
+  line-height: 1.3;
+}
+
+.medlaw-product-card-grid .wp-block-post-template {
+  gap: clamp(1.45rem, 2vw, 2.1rem);
+}
+
+.medlaw-product-card-grid {
+  margin: 0 !important;
+}
+
+.medlaw-product-card-grid .medlaw-knowledge-card {
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(18, 58, 102, 0.055);
+}
+
+.medlaw-product-card-grid .medlaw-knowledge-card-media {
+  min-height: 48px;
+  background:
+    linear-gradient(0deg, rgba(201, 219, 245, 0.38), rgba(201, 219, 245, 0.38)) 0 calc(100% - 1px) / 100% 1px no-repeat,
+    radial-gradient(circle at 20% 85%, rgba(183, 206, 240, 0.4), transparent 40%),
+    linear-gradient(145deg, #e6f0ff, #dce8fa);
+}
+
+.medlaw-product-card-grid .medlaw-knowledge-card-media::before {
+  left: 10px;
+  top: 7px;
+  bottom: auto;
+  font-size: 0.76rem;
+  letter-spacing: 0.02em;
+}
+
+.medlaw-product-card-grid .medlaw-knowledge-card-media::after {
+  content: "";
+  position: absolute;
+  right: 10px;
+  top: 6px;
+  width: 56px;
+  height: 32px;
+  border-radius: 8px;
+  background:
+    linear-gradient(rgba(46, 95, 162, 0.2), rgba(46, 95, 162, 0.2)) 7px 7px / 38px 5px no-repeat,
+    linear-gradient(rgba(46, 95, 162, 0.2), rgba(46, 95, 162, 0.2)) 7px 16px / 32px 5px no-repeat,
+    linear-gradient(rgba(46, 95, 162, 0.2), rgba(46, 95, 162, 0.2)) 7px 25px / 24px 5px no-repeat,
+    rgba(255, 255, 255, 0.34);
+  border: 1px solid rgba(99, 137, 188, 0.25);
+}
+
+.medlaw-product-card-grid .medlaw-knowledge-card-content {
+  gap: 0.22rem;
+  padding: 7px 8px 7px;
+}
+
+.medlaw-product-card-grid .medlaw-knowledge-card-kicker {
+  font-size: 0.76rem;
+}
+
+.medlaw-product-card-grid .medlaw-knowledge-card .wp-block-post-title {
+  font-size: clamp(1.06rem, 0.96vw, 1.22rem);
+  line-height: 1.18;
+  min-height: 2.34em;
+  max-height: 2.34em;
+}
+
+.medlaw-product-card-grid .medlaw-knowledge-card-date {
+  font-size: 0.84rem;
+  min-height: 1.12em;
+  max-height: 1.12em;
+}
+
+.medlaw-product-card-grid .medlaw-knowledge-card .wp-block-post-excerpt {
+  min-height: auto;
+  gap: 0.16rem;
+  display: grid;
+  grid-template-rows: 2.24em auto;
+}
+
+.medlaw-product-card-grid .medlaw-knowledge-card .wp-block-post-excerpt__excerpt {
+  min-height: 2.24em;
+  max-height: 2.24em;
+  line-height: 1.2;
+  font-size: 0.83rem;
+}
+
+.medlaw-product-card-grid .medlaw-knowledge-card .wp-block-post-excerpt__more-link {
+  width: 168px;
+  max-width: 100%;
+  justify-content: space-between;
+  white-space: nowrap;
+  min-height: 32px;
+  max-height: 32px;
+  margin: 0 auto;
+  align-self: end;
+  padding: 0 12px;
+  font-size: 0.84rem;
+  display: flex;
+  box-sizing: border-box;
+}
+
+.medlaw-product-card-grid .medlaw-knowledge-card-slot-grid {
+  margin-top: 0.15rem;
+  gap: 0.22rem;
+}
+
+.medlaw-product-card-grid .medlaw-knowledge-card-slot {
+  font-size: 0.74rem;
+  line-height: 1.18;
+  min-height: 2.5em;
+  max-height: 2.5em;
+  padding: 3px 5px;
+  overflow: hidden;
+}
+
+.medlaw-product-row-divider {
+  margin: 1.35rem 0 1.45rem;
+  padding: 0.45rem 0 0.35rem;
+  border-top: 1px solid #c9d9ee;
+  border-bottom: 1px solid #c9d9ee;
+}
+
+.medlaw-product-row-divider-title {
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.11em;
+  color: #1f4f86;
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.medlaw-product-row-divider-copy {
+  margin: 0.42rem 0 0;
+  color: #46658a;
+  font-size: 0.88rem;
+  max-width: 72ch;
+}
+
+.medlaw-product-row-divider-line {
+  margin-top: 0.72rem;
+  border-top: 1px solid #c0d2ea;
+  position: relative;
+}
+
+.medlaw-product-row-divider-line::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: -2px;
+  width: 168px;
+  border-top: 3px solid #c5312b;
+}
+
+.medlaw-knowledge-item {
+  margin: 0;
+  padding: 0 0 1rem;
+  border-bottom: 1px solid #d8dee7;
+}
+
+.medlaw-knowledge-item .wp-block-post-title {
+  margin: 0 0 0.22rem;
+  font-size: clamp(1.3rem, 1.5vw, 1.55rem);
+  line-height: 1.28;
+}
+
+.medlaw-knowledge-item .wp-block-post-title a {
+  color: #17315a;
+  text-decoration: none;
+}
+
+.medlaw-knowledge-item .wp-block-post-title a:hover,
+.medlaw-knowledge-item .wp-block-post-title a:focus-visible {
+  color: #0f4f9a;
+  text-decoration: underline;
+}
+
+.medlaw-knowledge-item .wp-block-post-date {
+  margin: 0 0 0.5rem;
+  color: #5a697a;
+  font-size: 0.94rem;
+}
+
+.medlaw-knowledge-item .wp-block-post-excerpt {
+  margin: 0;
+}
+
+.medlaw-knowledge-item .wp-block-post-excerpt__excerpt {
+  margin: 0;
+}
+
+.medlaw-knowledge-item .wp-block-post-excerpt__more-link {
+  display: inline-block;
+  margin-top: 0.45rem;
+  color: #0f4f9a;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.medlaw-knowledge-item .wp-block-post-excerpt__more-link:hover,
+.medlaw-knowledge-item .wp-block-post-excerpt__more-link:focus-visible {
+  text-decoration: underline;
+}
+
+.medlaw-knowledge-list .wp-block-query-pagination {
+  margin-top: 0.9rem;
+}
+
+.medlaw-rail {
+  min-width: 260px;
+  max-width: 332px;
+}
+
+.medlaw-rail-stack {
+  display: grid;
+  gap: 0.82rem;
+  position: sticky;
+  top: 136px;
+}
+
+.medlaw-rail-panel {
+  border-radius: 12px;
+  padding: 14px 15px;
+}
+
+.medlaw-rail-heading,
+.medlaw-rail-subheading {
+  margin: 0 0 0.56rem;
+  font-family: var(--wp--preset--font-family--interface-sans);
+  line-height: 1.32;
+  letter-spacing: 0.01em;
+}
+
+.medlaw-rail-heading {
+  font-size: clamp(1.05rem, 1vw, 1.2rem);
+  font-weight: 700;
+}
+
+.medlaw-rail-subheading {
+  font-size: clamp(0.99rem, 0.9vw, 1.08rem);
+  font-weight: 700;
+}
+
+.medlaw-rail-panel-dark {
+  background: linear-gradient(165deg, #123d71 0%, #0d2f58 100%);
+  border: 1px solid #1d4e87;
+  color: #ffffff;
+  box-shadow: 0 8px 22px rgba(12, 44, 84, 0.18);
+}
+
+.medlaw-rail-panel-light {
+  background: #f7fbff;
+  border: 1px solid #c8d8ef;
+  color: #1f3042;
+}
+
+.medlaw-rail-panel-data {
+  background: #f7fafd;
+  border: 1px solid #cfd9e8;
+  color: #24384d;
+}
+
+.medlaw-rail-panel-search {
+  background: #edf4ff;
+  border: 1px solid #c6d7ef;
+  color: #1f3042;
+}
+
+.medlaw-rail-panel-cta {
+  background: #f4f9ff;
+  border: 1px solid #c5d8ef;
+  color: #1f3042;
+}
+
+.medlaw-rail-link-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.5rem;
+}
+
+.medlaw-rail-link-list li {
+  position: relative;
+  padding-left: 0.92rem;
+}
+
+.medlaw-rail-link-list li::before {
+  content: "›";
+  position: absolute;
+  left: 0;
+  top: 0;
+  font-size: 0.96rem;
+  line-height: 1;
+  color: #d9554c;
+}
+
+.medlaw-rail-link-list a {
+  text-decoration: none;
+  font-size: 1rem;
+  line-height: 1.4;
+  font-weight: 600;
+}
+
+.medlaw-rail-panel-dark .medlaw-rail-link-list a {
+  color: #d8e8ff;
+}
+
+.medlaw-rail-link-list-light a {
+  color: #1d4f8c;
+}
+
+.medlaw-rail-link-list a:hover,
+.medlaw-rail-link-list a:focus-visible {
+  text-decoration: underline;
+}
+
+.medlaw-rail-panel-dark .medlaw-rail-link-list a:hover,
+.medlaw-rail-panel-dark .medlaw-rail-link-list a:focus-visible {
+  color: #ffffff;
+}
+
+.medlaw-rail-panel-data ul,
+.medlaw-rail-panel-data .medlaw-api-related-list {
+  margin: 0;
+}
+
+.medlaw-rail-search-form {
+  display: grid;
+  gap: 0.52rem;
+}
+
+.medlaw-rail-search-form input[type="search"] {
+  width: 100%;
+  border: 1px solid #b9c7d9;
+  border-radius: 9px;
+  padding: 10px 11px;
+  font-size: 0.95rem;
+}
+
+.medlaw-rail-search-form button {
+  border: 1px solid #0f4f9a;
+  border-radius: 9px;
+  background: #0f4f9a;
+  color: #ffffff;
+  font-size: 0.95rem;
+  font-weight: 700;
+  padding: 10px 12px;
+  cursor: pointer;
+}
+
+.medlaw-rail-search-form button:hover,
+.medlaw-rail-search-form button:focus-visible {
+  background: #0c4383;
+}
+
+.medlaw-rail-panel-cta p {
+  margin: 0;
+  color: #4d473d;
+  font-size: 0.98rem;
+  line-height: 1.48;
+}
+
+.medlaw-rail-cta-wrap {
+  margin-top: 0.8rem !important;
+}
+
+.medlaw-rail-cta {
+  display: inline-block;
+  border-radius: 9px;
+  background: #c5312b;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 700;
+  padding: 10px 14px;
+}
+
+.medlaw-rail-cta:hover,
+.medlaw-rail-cta:focus-visible {
+  background: #a92721;
+}
+
+.medlaw-case-review-form {
+  max-width: min(860px, 100%);
+  margin: 0 auto;
+  border-radius: 16px;
+  border-color: #cfd9e5;
+  box-shadow: var(--shadow-soft);
+  background:
+    linear-gradient(145deg, rgba(255, 255, 255, 0.98), rgba(245, 250, 255, 0.88)),
+    #ffffff;
+}
+
+.medlaw-case-review-form > h3 {
+  margin: 0 0 10px;
+  font-size: clamp(1.35rem, 2vw, 1.65rem);
+  line-height: 1.2;
+  color: #0d2f5f;
+}
+
+.medlaw-case-review-intro {
+  margin: 0 0 14px;
+  color: #3e4d5d;
+  font-size: 0.98rem;
+}
+
+.medlaw-case-review-form form {
+  display: grid;
+  gap: 14px;
+}
+
+.medlaw-case-review-form fieldset {
+  border: 1px solid #d0d9e5;
+  border-radius: 12px;
+  margin: 0;
+  padding: 16px;
+  display: none;
+  background: #ffffff;
+}
+
+.medlaw-case-review-form fieldset.is-active {
+  display: grid;
+  gap: 12px;
+  animation: medlaw-fade-in 0.25s ease;
+}
+
+.medlaw-case-review-form legend {
+  font-weight: 600;
+  color: #143961;
+  padding: 0 8px;
+}
+
+.medlaw-field {
+  display: grid;
+  gap: 6px;
+  margin: 0;
+}
+
+.medlaw-field-label {
+  font-size: 0.9rem;
+  color: #203347;
+  font-weight: 500;
+}
+
+.medlaw-case-review-form input,
+.medlaw-case-review-form textarea,
+.medlaw-case-review-form select {
+  width: 100%;
+  border: 1px solid #bcc9d7;
+  border-radius: 9px;
+  padding: 10px 11px;
+  background: #ffffff;
+  color: #17293a;
+  font-size: 0.95rem;
+  line-height: 1.4;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.medlaw-case-review-form textarea {
+  resize: vertical;
+  min-height: 110px;
+}
+
+.medlaw-case-review-form input:focus-visible,
+.medlaw-case-review-form textarea:focus-visible,
+.medlaw-case-review-form select:focus-visible {
+  border-color: #0f4f9a;
+  box-shadow: 0 0 0 3px rgba(15, 79, 154, 0.18);
+  outline: none;
+}
+
+.medlaw-field.has-error input,
+.medlaw-field.has-error textarea,
+.medlaw-field.has-error select,
+.medlaw-checkbox-field.has-error {
+  border-color: #b43d3d;
+}
+
+.medlaw-field-error {
+  color: #8f2d2d;
+  font-size: 0.82rem;
+  line-height: 1.35;
+}
+
+.medlaw-checkbox-field {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  border: 1px solid #d0d9e5;
+  border-radius: 9px;
+  padding: 10px 11px;
+  margin: 0;
+  cursor: pointer;
+}
+
+.medlaw-checkbox-field.is-disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.medlaw-checkbox-field input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  margin-top: 2px;
+  flex: 0 0 auto;
+}
+
+.medlaw-checkbox-label {
+  font-size: 0.9rem;
+  line-height: 1.4;
+  color: #213549;
+}
+
+.medlaw-case-review-stepper {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 8px;
+  margin: 0 0 16px;
+  padding: 0;
+  list-style: none;
+}
+
+.medlaw-case-review-stepper li {
+  border: 1px solid #d4dae0;
+  border-radius: 999px;
+  text-align: center;
+  padding: 7px 10px;
+  font-size: 12px;
+  color: #5f6b77;
+  background: #f8fafc;
+}
+
+.medlaw-case-review-stepper li.is-active {
+  border-color: #0f4f9a;
+  color: #0f4f9a;
+  background: #eaf2fe;
+  font-weight: 600;
+}
+
+.medlaw-case-review-stepper li.is-complete {
+  border-color: #2a7463;
+  color: #155a49;
+  background: #e9f7f2;
+}
+
+.medlaw-case-review-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 4px;
+}
+
+.medlaw-case-review-actions button,
+.medlaw-case-review-payment-button {
+  border: 1px solid #0f4f9a;
+  background: #ffffff;
+  color: #0f4f9a;
+  border-radius: 999px;
+  padding: 9px 16px;
+  cursor: pointer;
+  font-weight: 600;
+  line-height: 1;
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
+  touch-action: manipulation;
+}
+
+.medlaw-case-review-actions button[data-step-next="1"],
+.medlaw-case-review-actions button[data-step-submit="1"],
+.medlaw-case-review-payment-button {
+  background: #0f4f9a;
+  color: #ffffff;
+}
+
+.medlaw-case-review-actions button:hover,
+.medlaw-case-review-payment-button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 14px rgba(13, 47, 95, 0.18);
+}
+
+.medlaw-case-review-actions button:focus-visible,
+.medlaw-case-review-payment-button:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(15, 79, 154, 0.24);
+}
+
+.medlaw-case-review-actions button[disabled],
+.medlaw-case-review-payment-button[disabled] {
+  opacity: 0.55;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+.medlaw-case-review-feedback {
+  margin-top: 4px;
+  min-height: 24px;
+  font-size: 0.9rem;
+}
+
+.medlaw-case-review-feedback.is-error {
+  color: #8f2d2d;
+}
+
+.medlaw-case-review-feedback.is-success {
+  color: #16644e;
+}
+
+.medlaw-case-review-feedback.is-info {
+  color: #134f88;
+}
+
+.medlaw-review-summary {
+  border: 1px solid #d4dde9;
+  border-radius: 10px;
+  background: #f7fafd;
+  padding: 12px;
+}
+
+.medlaw-review-summary-list {
+  margin: 0;
+  padding-left: 18px;
+  display: grid;
+  gap: 5px;
+}
+
+.medlaw-case-review-success {
+  border: 1px solid #b7dfd3;
+  background: #f2fbf7;
+  border-radius: 12px;
+  padding: 14px;
+  margin-top: 8px;
+}
+
+.medlaw-case-review-success h4 {
+  margin-top: 0;
+  margin-bottom: 8px;
+}
+
+.medlaw-case-review-payment {
+  margin-top: 12px;
+  border: 1px solid #c8d9f0;
+  border-radius: 10px;
+  background: #f4f8ff;
+  padding: 12px;
+}
+
+.medlaw-case-review-payment h5 {
+  margin: 0 0 6px;
+}
+
+@keyframes medlaw-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.medlaw-api-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.medlaw-api-card {
+  padding: 16px;
+}
+
+.medlaw-api-card h3 {
+  margin: 0 0 8px;
+  font-size: clamp(1.2rem, 0.95vw, 1.34rem);
+  line-height: 1.3;
+}
+
+.medlaw-api-card h3 a,
+.medlaw-api-card h3 a:visited {
+  color: #0f3e80;
+  text-decoration: none;
+}
+
+.medlaw-api-card h3 a:hover,
+.medlaw-api-card h3 a:focus-visible {
+  color: #0f4f9a;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 2px;
+}
+
+.medlaw-api-card p {
+  margin: 0 0 8px;
+}
+
+.medlaw-api-card-meta {
+  color: #5f6b77;
+  font-size: 0.92rem;
+}
+
+.medlaw-api-related-list {
+  margin: 0;
+  padding-left: 16px;
+}
+
+.medlaw-api-empty,
+.medlaw-api-error {
+  margin: 0;
+  color: #5f6b77;
+}
+
+.medlaw-honeypot {
+  position: absolute !important;
+  left: -9999px !important;
+  width: 1px !important;
+  height: 1px !important;
+  opacity: 0 !important;
+}
+
+@media (max-width: 1160px) {
+  .medlaw-knowledge-card-grid .wp-block-post-template {
+    grid-template-columns: 1fr;
+  }
+
+  .medlaw-home-topics .medlaw-api-grid,
+  .medlaw-home-updates .medlaw-api-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .medlaw-case-review-teaser .wp-block-columns {
+    gap: 1rem;
+  }
+
+  .medlaw-knowledge-layout {
+    flex-wrap: wrap !important;
+  }
+
+  .medlaw-knowledge-layout > .wp-block-column {
+    flex-basis: 100% !important;
+  }
+
+  .medlaw-rail {
+    max-width: none;
+  }
+
+  .medlaw-rail-stack {
+    position: static;
+  }
+}
+
+@media (min-width: 1161px) and (max-width: 1440px) {
+  .medlaw-knowledge-card-grid-three .wp-block-post-template {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 1280px) {
+  .medlaw-topbar-eyebrow {
+    font-size: 0.82rem;
+  }
+
+  .medlaw-topbar-contact {
+    font-size: 0.78rem;
+    gap: 8px;
+  }
+
+  .medlaw-brand-lockup {
+    min-width: 248px;
+  }
+
+  .medlaw-brand-wordmark {
+    width: clamp(190px, 16vw, 260px);
+  }
+
+  .medlaw-brand-subline {
+    display: none;
+  }
+}
+
+@media (max-width: 1024px) {
+  .medlaw-hero-editorial {
+    padding-top: 34px !important;
+    padding-bottom: 28px !important;
+  }
+
+  .medlaw-hero-content-row {
+    gap: 1rem;
+  }
+
+  .medlaw-hero-media img {
+    min-height: 340px;
+  }
+
+  .medlaw-hero-title {
+    max-width: none;
+  }
+
+  .medlaw-hero-secondary {
+    min-height: 340px;
+  }
+
+  .medlaw-intro-mission > h2 {
+    font-size: clamp(1.6rem, 4.2vw, 2rem);
+  }
+
+  .medlaw-topbar-row {
+    flex-wrap: wrap;
+    row-gap: 8px;
+  }
+
+  .medlaw-topbar-meta {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .medlaw-main-nav .wp-block-navigation-item__content {
+    font-size: 0.99rem;
+  }
+
+  .medlaw-header-cta {
+    min-height: 40px;
+    padding: 0 16px;
+    font-size: 0.86rem;
+  }
+}
+
+@media (max-width: 780px) {
+  .medlaw-knowledge-card-media {
+    min-height: 148px;
+  }
+
+  .medlaw-knowledge-card-slot-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .medlaw-archive-accent-tags {
+    gap: 0.4rem;
+  }
+
+  .medlaw-hero-editorial {
+    border-radius: 12px;
+    padding-top: 22px !important;
+    padding-bottom: 20px !important;
+  }
+
+  .medlaw-hero-content-row {
+    flex-wrap: wrap !important;
+  }
+
+  .medlaw-hero-content-row > .wp-block-column {
+    flex-basis: 100% !important;
+  }
+
+  .medlaw-hero-media img {
+    min-height: 240px;
+  }
+
+  .medlaw-hero-title {
+    max-width: 100%;
+    font-size: clamp(2.1rem, 8.8vw, 2.9rem);
+  }
+
+  .medlaw-hero-secondary {
+    min-height: auto;
+    justify-content: flex-start;
+    gap: 0.75rem;
+  }
+
+  .medlaw-home-topics .medlaw-api-grid,
+  .medlaw-home-updates .medlaw-api-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .medlaw-case-review-teaser .wp-block-columns {
+    display: grid;
+    gap: 0.85rem;
+  }
+
+  .medlaw-home-capabilities .wp-block-columns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.65rem;
+  }
+
+  .medlaw-topbar-shell {
+    padding-top: 8px !important;
+    padding-bottom: 8px !important;
+  }
+
+  .medlaw-topbar-eyebrow {
+    font-size: 0.76rem;
+  }
+
+  .medlaw-topbar-contact {
+    font-size: 0.72rem;
+    white-space: normal;
+    flex-wrap: wrap;
+    row-gap: 2px;
+  }
+
+  .medlaw-topbar-shell .medlaw-lang-link {
+    padding: 2px 8px;
+    font-size: 0.68rem;
+  }
+
+  .medlaw-header-row {
+    flex-wrap: wrap;
+    row-gap: 10px;
+  }
+
+  .medlaw-brand-lockup {
+    min-width: 0;
+  }
+
+  .medlaw-brand-link {
+    gap: 10px;
+  }
+
+  .medlaw-brand-mark {
+    width: 44px;
+    height: 44px;
+    flex-basis: 44px;
+  }
+
+  .medlaw-brand-wordmark {
+    width: min(52vw, 220px);
+  }
+
+  .medlaw-main-nav {
+    order: 3;
+    flex-basis: 100%;
+  }
+
+  .medlaw-header-cta-wrap {
+    order: 2;
+  }
+
+  .medlaw-main-nav .wp-block-navigation__container {
+    flex-wrap: wrap !important;
+    justify-content: flex-start;
+    gap: 10px 14px;
+  }
+
+  .medlaw-main-nav .wp-block-navigation__container > .wp-block-navigation-item {
+    padding: 0;
+  }
+
+  .medlaw-main-nav .wp-block-navigation__container > .wp-block-navigation-item + .wp-block-navigation-item::before {
+    display: none;
+  }
+
+  .medlaw-main-nav .wp-block-navigation-item__content {
+    font-size: 1.03rem;
+  }
+
+  .medlaw-home-toc > h3 {
+    font-size: 1.2rem;
+  }
+
+  .medlaw-case-review-stepper {
+    grid-template-columns: 1fr;
+  }
+
+  .medlaw-case-review-form {
+    border-radius: 12px;
+  }
+
+  .medlaw-case-review-form fieldset {
+    padding: 12px;
+  }
+
+  .medlaw-case-review-actions {
+    flex-wrap: wrap;
+  }
+
+  .medlaw-case-review-actions button,
+  .medlaw-case-review-payment-button {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .medlaw-api-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.medlaw-lang-switcher {
+  display: inline-flex;
+  gap: 10px;
+  margin-left: 0;
+  flex: 0 0 auto;
+}
+
+.medlaw-lang-link {
+  display: inline-block;
+  border: 1px solid #d4dae0;
+  border-radius: 999px;
+  padding: 5px 11px;
+  text-decoration: none;
+  color: #334152;
+  background: #f7f9fc;
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  line-height: 1.2;
+}
+
+.medlaw-lang-link.is-current {
+  border-color: #1f4e56;
+  color: #1f4e56;
+  background: #eef7f5;
+  font-weight: 600;
+}
+
+.medlaw-site-footer {
+  margin-top: clamp(2rem, 4vw, 3.2rem);
+  background: #1b2b45;
+  color: #ffffff;
+  border-radius: 0 !important;
+}
+
+.medlaw-footer-wrap {
+  width: min(var(--container-wide), 100%);
+  margin: 0 auto;
+}
+
+.medlaw-footer-main {
+  display: grid;
+  grid-template-columns: minmax(260px, 1.05fr) minmax(220px, 0.88fr) minmax(260px, 1fr);
+  gap: clamp(1.4rem, 2.6vw, 2.25rem);
+  align-items: start;
+}
+
+.medlaw-footer-brand,
+.medlaw-footer-navigation,
+.medlaw-footer-contact,
+.medlaw-footer-disclaimer,
+.medlaw-footer-meta {
+  min-width: 0;
+}
+
+.medlaw-footer-brand {
+  display: grid;
+  gap: 0.85rem;
+  align-content: start;
+}
+
+.medlaw-footer-brand-identity {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.9rem;
+}
+
+.medlaw-footer-brand-mark {
+  width: 3.25rem;
+  height: 3.25rem;
+  flex: 0 0 auto;
+}
+
+.medlaw-footer-brand-lockup {
+  display: grid;
+  gap: 0.2rem;
+  align-content: start;
+}
+
+.medlaw-footer-title {
+  margin: 0;
+  color: #ffffff;
+  font-family: var(--wp--preset--font-family--editorial-serif);
+  font-size: clamp(1.68rem, 2.2vw, 2.15rem);
+  line-height: 1.08;
+}
+
+.medlaw-footer-subtitle {
+  margin: 0;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.79);
+}
+
+.medlaw-footer-tagline {
+  margin: 0;
+  max-width: 24rem;
+  color: rgba(255, 255, 255, 0.83);
+  font-size: 0.99rem;
+  line-height: 1.62;
+}
+
+.medlaw-footer-description {
+  margin: 0;
+  max-width: 26rem;
+  color: rgba(255, 255, 255, 0.91);
+  font-size: 1.03rem;
+  line-height: 1.74;
+}
+
+.medlaw-footer-cta-wrap {
+  margin: 0.35rem 0 0;
+}
+
+.medlaw-footer-cta {
+  display: inline-block;
+  background: #c9302c;
+  border: 1px solid #c9302c;
+  border-radius: 10px;
+  color: #ffffff;
+  font-size: 1.03rem;
+  font-weight: 700;
+  line-height: 1;
+  padding: 14px 26px;
+  text-decoration: none;
+  transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+
+.medlaw-footer-cta:hover,
+.medlaw-footer-cta:focus-visible {
+  background: #b12a26;
+  border-color: #b12a26;
+  transform: translateY(-1px);
+}
+
+.medlaw-footer-heading {
+  margin: 0 0 1rem;
+  color: rgba(255, 255, 255, 0.79);
+  font-family: var(--wp--preset--font-family--interface-sans);
+  font-size: 0.84rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+.medlaw-footer-menu {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.65rem;
+}
+
+.medlaw-footer-menu a {
+  color: rgba(255, 255, 255, 0.94);
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.56;
+  text-decoration: none;
+  transition: color 0.16s ease;
+}
+
+.medlaw-footer-menu a:hover,
+.medlaw-footer-menu a:focus-visible {
+  color: #ffffff;
+  text-decoration: underline;
+  text-underline-offset: 0.16em;
+}
+
+.medlaw-footer-contact-list {
+  display: grid;
+  gap: 0.95rem;
+}
+
+.medlaw-footer-contact-item {
+  margin: 0;
+  display: grid;
+  row-gap: 0.12rem;
+}
+
+.medlaw-footer-contact-label {
+  font-family: var(--wp--preset--font-family--interface-sans);
+  font-size: 0.84rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.medlaw-footer-contact-value {
+  color: rgba(255, 255, 255, 0.94);
+  line-height: 1.62;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+a.medlaw-footer-contact-value:hover,
+a.medlaw-footer-contact-value:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: 0.16em;
+}
+
+.medlaw-footer-divider {
+  margin: clamp(2rem, 3vw, 2.5rem) 0 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.medlaw-footer-legal {
+  display: grid;
+  grid-template-columns: minmax(0, 1.18fr) auto;
+  gap: 1.75rem;
+  align-items: start;
+  padding-top: 1.7rem;
+}
+
+.medlaw-footer-disclaimer h4 {
+  margin: 0 0 0.65rem;
+  color: rgba(255, 255, 255, 0.76);
+  font-family: var(--wp--preset--font-family--interface-sans);
+  font-size: 0.84rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.medlaw-footer-disclaimer p,
+.medlaw-footer-meta p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.82);
+  font-size: 0.96rem;
+  line-height: 1.72;
+}
+
+.medlaw-footer-disclaimer p + p {
+  margin-top: 0.65rem;
+}
+
+.medlaw-footer-meta {
+  display: grid;
+  gap: 0.75rem;
+  justify-items: end;
+  text-align: right;
+}
+
+.medlaw-footer-legal-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 0.85rem 1rem;
+}
+
+.medlaw-footer-legal-links a {
+  color: #ffffff;
+  font-size: 0.95rem;
+  font-weight: 500;
+  text-decoration: underline;
+  text-decoration-color: rgba(255, 255, 255, 0.28);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+}
+
+.medlaw-footer-legal-links a:hover,
+.medlaw-footer-legal-links a:focus-visible {
+  text-decoration-color: #ffffff;
+}
+
+@media (max-width: 1120px) {
+  .medlaw-footer-main {
+    grid-template-columns: minmax(260px, 1fr) minmax(220px, 1fr);
+  }
+
+  .medlaw-footer-brand {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 820px) {
+  .medlaw-footer-main,
+  .medlaw-footer-legal {
+    grid-template-columns: 1fr;
+  }
+
+  .medlaw-footer-meta {
+    justify-items: start;
+    text-align: left;
+  }
+
+  .medlaw-footer-legal-links {
+    justify-content: flex-start;
+  }
+}

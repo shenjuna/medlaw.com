@@ -1,0 +1,30 @@
+<!-- wp:template-part {"slug":"header","theme":"medlaw","tagName":"header"} /-->
+
+<!-- wp:group {"align":"wide","className":"medlaw-knowledge-page","layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignwide medlaw-knowledge-page">
+  <!-- wp:columns {"verticalAlignment":"top","className":"medlaw-knowledge-layout"} -->
+  <div class="wp-block-columns are-vertically-aligned-top medlaw-knowledge-layout">
+    <!-- wp:column {"verticalAlignment":"top","width":"68%","className":"medlaw-knowledge-main"} -->
+    <div class="wp-block-column is-vertically-aligned-top medlaw-knowledge-main" style="flex-basis:68%">
+      <!-- wp:post-title {"level":1,"fontSize":"h1"} /-->
+      <!-- wp:paragraph {"className":"medlaw-knowledge-intro"} -->
+      <p class="medlaw-knowledge-intro">Use the secure multi-step form to submit product, diagnosis, and timeline details for individualized case review.</p>
+      <!-- /wp:paragraph -->
+      <!-- wp:medlaw/case-review-form /-->
+      <!-- wp:pattern {"slug":"medlaw/footer-disclaimer-bilingual"} /-->
+    </div>
+    <!-- /wp:column -->
+
+    <!-- wp:column {"verticalAlignment":"top","width":"32%","className":"medlaw-rail"} -->
+    <div class="wp-block-column is-vertically-aligned-top medlaw-rail" style="flex-basis:32%">
+      <!-- wp:shortcode -->
+      [medlaw_knowledge_sidebar context="case-review"]
+      <!-- /wp:shortcode -->
+    </div>
+    <!-- /wp:column -->
+  </div>
+  <!-- /wp:columns -->
+</div>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer","theme":"medlaw","tagName":"footer"} /-->

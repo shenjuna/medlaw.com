@@ -22,6 +22,7 @@ MedLaw 的目标不是再做一个传统律师获客页，而是做成“内容�
 - 数据：内容对象进 WordPress 内容表；敏感 intake 数据落入独立安全表并做字段级加密；
 - 管理：Gutenberg 模板锁定，确保编辑可改文字但不能破坏布局；
 - 交付：先定数据模型，再做主题基础，再做模板与安全 intake，最后做多语言与 QA。
+- 环境：当前阶段仅在本地 Docker dev 环境开发与验收；后续生产部署采用 AWS Lightsail 单机 + SSH 迁移（与 `glplawsuits.com-wp` 项目方式一致）。
 
 ## 代表性参考页与可借鉴的表达模式
 
@@ -393,9 +394,10 @@ MedLaw 最重要的开发顺序不是“先把首页画出来”，而是**先�
 | REST API 与前台数据绑定 | 3–5 天 | Backend Dev | `/medlaw/v1/*` 路由、缓存策略、前台 query adaptor | 首页与专题页可自动拉取 updates、related items |
 | 安全 Case Review 子系统 | 6–9 天 | Backend Dev / Security | intake 表、加密、上传、审计、通知、后台 review screen | 敏感字段加密、附件不公开、通知不含 PHI、审计日志完整 |
 | 双语与编辑工作流 | 4–6 天 | Content Ops / Dev | `/en/` `/zh/`、语言切换、翻译流程、术语表 | 双语模板一致；语言切换正确；固定法律文案完全同步 |
-| QA、审计与上线 | 4–7 天 | QA / SEO / 律师复核 | 安全报告、无障碍测试、SEO 检查、tone 合规检查、发布清单 | 关键页面通过安全、SEO、a11y、内容边界四类审计 |
+| QA、审计与上线 | 4–7 天 | QA / SEO / 律师复核 | 安全报告、无障碍测试、SEO 检查、tone 合规检查、发布清单、Lightsail SSH 迁移 runbook 与 smoke 脚本 | 关键页面通过安全、SEO、a11y、内容边界四类审计，且具备从本地到 Lightsail 的可执行迁移路径 |
 
 如果由 1 名前端 + 1 名 WP 全栈 + 1 名内容/律师 reviewer 并行推进，比较现实的节奏是 **5–7 周**；如果是单开发者串行推进，则更接近 **7–9 周**。
+在真实生产域名与 SSH 主机尚未提供前，`T-0902` 仅做本地发布演练与 smoke 验证，不执行真实线上切换。
 
 仓库落位方面，当前对话里我无法直接读取你已连接的 GitHub 仓库目录，所以这里按**标准 WordPress**与**Bedrock**两种常见方式给出建议路径。你可以直接把这套结构映射进现有仓库。
 
@@ -493,6 +495,13 @@ tests/
 web/app/themes/medlaw/
 web/app/mu-plugins/medlaw-core/
 ```
+
+**本地开发基线（当前阶段）**
+
+- 本地运行入口：Docker Compose（WordPress + MariaDB + WP-CLI）
+- 本地验证 URL：`http://localhost:8098`
+- 任务执行原则：所有开发、测试、QA 报告先在本地闭环
+- 上线执行原则：仅在生产参数齐备后，按 Lightsail SSH 迁移脚本执行切换
 
 建议的 GitHub 工作方式如下：
 

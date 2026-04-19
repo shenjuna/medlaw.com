@@ -1,0 +1,79 @@
+services:
+  db:
+    image: mariadb:11
+    container_name: medlaw-db
+    restart: unless-stopped
+    environment:
+      MARIADB_DATABASE: wordpress
+      MARIADB_USER: wp
+      MARIADB_PASSWORD: wp
+      MARIADB_ROOT_PASSWORD: root
+    volumes:
+      - medlaw_db_data:/var/lib/mysql
+
+  wordpress:
+    image: wordpress:latest
+    container_name: medlaw-wordpress
+    restart: unless-stopped
+    depends_on:
+      - db
+    ports:
+      - "8098:80"
+    environment:
+      WORDPRESS_DB_HOST: db:3306
+      WORDPRESS_DB_USER: wp
+      WORDPRESS_DB_PASSWORD: wp
+      WORDPRESS_DB_NAME: wordpress
+      WORDPRESS_CONFIG_EXTRA: |
+        define('WP_HOME', 'http://localhost:8098');
+        define('WP_SITEURL', 'http://localhost:8098');
+      MEDLAW_S3_BUCKET: medlaw.com
+      MEDLAW_AWS_REGION: us-west-1
+      MEDLAW_AWS_PROFILE: person
+      AWS_ACCESS_KEY_ID: ${AWS_ACCESS_KEY_ID:-}
+      AWS_SECRET_ACCESS_KEY: ${AWS_SECRET_ACCESS_KEY:-}
+      AWS_SESSION_TOKEN: ${AWS_SESSION_TOKEN:-}
+      MEDLAW_CASE_REVIEW_KEY: VBoC6g9nAoq9KWwjuhPICEEsJ/vFfu6wiZunWuMemXc=
+      MEDLAW_CASE_REVIEW_KEY_VERSION: v1
+      MEDLAW_PRIORITY_REVIEW_AMOUNT_CENTS: ${MEDLAW_PRIORITY_REVIEW_AMOUNT_CENTS:-4900}
+      MEDLAW_PRIORITY_REVIEW_CURRENCY: ${MEDLAW_PRIORITY_REVIEW_CURRENCY:-usd}
+      STRIPE_SECRET_KEY: ${STRIPE_SECRET_KEY:-}
+      STRIPE_WEBHOOK_SECRET: ${STRIPE_WEBHOOK_SECRET:-}
+      HOME: /home/www-data
+    volumes:
+      - medlaw_wp_data:/var/www/html
+      - ./wp-content:/var/www/html/wp-content
+      - ${HOME}/.aws:/home/www-data/.aws:ro
+
+  wpcli:
+    image: wordpress:cli
+    container_name: medlaw-wpcli
+    depends_on:
+      - wordpress
+    environment:
+      WORDPRESS_DB_HOST: db:3306
+      WORDPRESS_DB_USER: wp
+      WORDPRESS_DB_PASSWORD: wp
+      WORDPRESS_DB_NAME: wordpress
+      MEDLAW_S3_BUCKET: medlaw.com
+      MEDLAW_AWS_REGION: us-west-1
+      MEDLAW_AWS_PROFILE: person
+      AWS_ACCESS_KEY_ID: ${AWS_ACCESS_KEY_ID:-}
+      AWS_SECRET_ACCESS_KEY: ${AWS_SECRET_ACCESS_KEY:-}
+      AWS_SESSION_TOKEN: ${AWS_SESSION_TOKEN:-}
+      MEDLAW_CASE_REVIEW_KEY: VBoC6g9nAoq9KWwjuhPICEEsJ/vFfu6wiZunWuMemXc=
+      MEDLAW_CASE_REVIEW_KEY_VERSION: v1
+      MEDLAW_PRIORITY_REVIEW_AMOUNT_CENTS: ${MEDLAW_PRIORITY_REVIEW_AMOUNT_CENTS:-4900}
+      MEDLAW_PRIORITY_REVIEW_CURRENCY: ${MEDLAW_PRIORITY_REVIEW_CURRENCY:-usd}
+      STRIPE_SECRET_KEY: ${STRIPE_SECRET_KEY:-}
+      STRIPE_WEBHOOK_SECRET: ${STRIPE_WEBHOOK_SECRET:-}
+      HOME: /home/www-data
+    volumes:
+      - medlaw_wp_data:/var/www/html
+      - ./wp-content:/var/www/html/wp-content
+      - ${HOME}/.aws:/home/www-data/.aws:ro
+    entrypoint: ["wp"]
+
+volumes:
+  medlaw_db_data:
+  medlaw_wp_data:

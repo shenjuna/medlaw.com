@@ -1,0 +1,10 @@
+/Users/shenjun/Documents/GitHub/medlaw.com/wp-content/themes/medlaw/functions.php
+/Users/shenjun/Documents/GitHub/medlaw.com/tests/qa/seo-i18n-verify.mjs
+/Users/shenjun/Documents/GitHub/medlaw.com/tests/qa/run-all.mjs
+/Users/shenjun/Documents/GitHub/medlaw.com/artifacts/runs/2026-04-18-2114/run-summary.md
+/Users/shenjun/Documents/GitHub/medlaw.com/artifacts/runs/2026-04-18-2114/audit-findings.md
+/Users/shenjun/Documents/GitHub/medlaw.com/artifacts/runs/2026-04-18-2114/task-status.json
+/Users/shenjun/Documents/GitHub/medlaw.com/artifacts/runs/2026-04-18-2114/page-audit.json
+/Users/shenjun/Documents/GitHub/medlaw.com/artifacts/runs/2026-04-18-2114/screenshots/home-en.png
+/Users/shenjun/Documents/GitHub/medlaw.com/artifacts/runs/2026-04-18-2114/screenshots/home-zh.png
+/Users/shenjun/Documents/GitHub/medlaw.com/artifacts/runs/2026-04-18-2114/screenshots/case-review-en.png

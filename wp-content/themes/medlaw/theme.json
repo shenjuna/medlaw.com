@@ -1,0 +1,207 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "settings": {
+    "appearanceTools": true,
+    "layout": {
+      "contentSize": "1260px",
+      "wideSize": "1520px"
+    },
+    "spacing": {
+      "units": ["px", "rem", "%", "vw"],
+      "spacingSizes": [
+        {
+          "name": "4",
+          "slug": "space-4",
+          "size": "4px"
+        },
+        {
+          "name": "8",
+          "slug": "space-8",
+          "size": "8px"
+        },
+        {
+          "name": "12",
+          "slug": "space-12",
+          "size": "12px"
+        },
+        {
+          "name": "16",
+          "slug": "space-16",
+          "size": "16px"
+        },
+        {
+          "name": "24",
+          "slug": "space-24",
+          "size": "24px"
+        },
+        {
+          "name": "32",
+          "slug": "space-32",
+          "size": "32px"
+        },
+        {
+          "name": "48",
+          "slug": "space-48",
+          "size": "48px"
+        },
+        {
+          "name": "64",
+          "slug": "space-64",
+          "size": "64px"
+        },
+        {
+          "name": "80",
+          "slug": "space-80",
+          "size": "80px"
+        },
+        {
+          "name": "96",
+          "slug": "space-96",
+          "size": "96px"
+        },
+        {
+          "name": "128",
+          "slug": "space-128",
+          "size": "128px"
+        }
+      ]
+    },
+    "color": {
+      "palette": [
+        {
+          "name": "Paper",
+          "slug": "paper",
+          "color": "#f8f7f3"
+        },
+        {
+          "name": "Canvas",
+          "slug": "canvas",
+          "color": "#ffffff"
+        },
+        {
+          "name": "Text",
+          "slug": "text",
+          "color": "#1f252b"
+        },
+        {
+          "name": "Muted",
+          "slug": "muted",
+          "color": "#5f6b77"
+        },
+        {
+          "name": "Border",
+          "slug": "border",
+          "color": "#d4dae0"
+        },
+        {
+          "name": "Accent",
+          "slug": "accent",
+          "color": "#1f4e56"
+        }
+      ]
+    },
+    "typography": {
+      "fontFamilies": [
+        {
+          "fontFamily": "\"Source Serif 4\", Georgia, serif",
+          "name": "Editorial Serif",
+          "slug": "editorial-serif"
+        },
+        {
+          "fontFamily": "\"IBM Plex Sans\", \"Segoe UI\", sans-serif",
+          "name": "Interface Sans",
+          "slug": "interface-sans"
+        }
+      ],
+      "fontSizes": [
+        {
+          "name": "Display",
+          "slug": "display",
+          "size": "3.5rem"
+        },
+        {
+          "name": "H1",
+          "slug": "h1",
+          "size": "2.75rem"
+        },
+        {
+          "name": "H2",
+          "slug": "h2",
+          "size": "2.125rem"
+        },
+        {
+          "name": "H3",
+          "slug": "h3",
+          "size": "1.75rem"
+        },
+        {
+          "name": "H4",
+          "slug": "h4",
+          "size": "1.375rem"
+        },
+        {
+          "name": "Body Large",
+          "slug": "body-large",
+          "size": "1.1875rem"
+        },
+        {
+          "name": "Body",
+          "slug": "body",
+          "size": "1.0625rem"
+        },
+        {
+          "name": "Small",
+          "slug": "small",
+          "size": "0.875rem"
+        }
+      ],
+      "lineHeight": true
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "var(--wp--preset--color--paper)",
+      "text": "var(--wp--preset--color--text)"
+    },
+    "typography": {
+      "fontFamily": "var(--wp--preset--font-family--interface-sans)",
+      "lineHeight": "1.7"
+    },
+    "blocks": {
+      "core/heading": {
+        "typography": {
+          "fontFamily": "var(--wp--preset--font-family--editorial-serif)",
+          "lineHeight": "1.25"
+        }
+      },
+      "core/group": {
+        "border": {
+          "radius": "10px"
+        }
+      },
+      "core/button": {
+        "border": {
+          "radius": "999px"
+        }
+      }
+    }
+  },
+  "templateParts": [
+    {
+      "name": "header",
+      "title": "Header",
+      "area": "header"
+    },
+    {
+      "name": "footer",
+      "title": "Footer",
+      "area": "footer"
+    },
+    {
+      "name": "site-shell",
+      "title": "Site Shell",
+      "area": "uncategorized"
+    }
+  ]
+}

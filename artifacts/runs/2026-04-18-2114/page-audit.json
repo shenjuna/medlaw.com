@@ -1,0 +1,88 @@
+[
+  {
+    "key": "home-en",
+    "url": "http://localhost:8098/",
+    "status": 200,
+    "title": "MedLaw Dev",
+    "lang": "en-US",
+    "h1": "Medical-Legal Review for Complex Product Injury Claims",
+    "canonical": [],
+    "hreflangs": [
+      {
+        "lang": "en",
+        "href": "http://localhost:8098/"
+      },
+      {
+        "lang": "zh",
+        "href": "http://localhost:8098/zh/"
+      }
+    ],
+    "switcherLinks": [
+      {
+        "text": "EN",
+        "href": "http://localhost:8098/",
+        "current": true
+      },
+      {
+        "text": "ZH",
+        "href": "http://localhost:8098/zh/",
+        "current": false
+      }
+    ]
+  },
+  {
+    "key": "home-zh",
+    "url": "http://localhost:8098/zh/",
+    "status": 200,
+    "title": "MedLaw Dev",
+    "lang": "zh-CN",
+    "h1": "Medical-Legal Review for Complex Product Injury Claims",
+    "canonical": [],
+    "hreflangs": [
+      {
+        "lang": "en",
+        "href": "http://localhost:8098/"
+      },
+      {
+        "lang": "zh",
+        "href": "http://localhost:8098/zh/"
+      }
+    ],
+    "switcherLinks": [
+      {
+        "text": "EN",
+        "href": "http://localhost:8098/",
+        "current": false
+      },
+      {
+        "text": "ZH",
+        "href": "http://localhost:8098/zh/",
+        "current": true
+      }
+    ]
+  },
+  {
+    "key": "case-review-en",
+    "url": "http://localhost:8098/case-review/",
+    "status": 200,
+    "title": "Case Review – MedLaw Dev",
+    "lang": "en-US",
+    "h1": "Case Review",
+    "canonical": [
+      "http://localhost:8098/case-review/"
+    ],
+    "hreflangs": [],
+    "switcherLinks": [
+      {
+        "text": "EN",
+        "href": "http://localhost:8098/case-review/",
+        "current": true
+      },
+      {
+        "text": "ZH",
+        "href": "http://localhost:8098/zh/",
+        "current": false
+      }
+    ]
+  }
+]
