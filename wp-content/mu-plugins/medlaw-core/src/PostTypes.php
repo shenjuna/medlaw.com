@@ -8,6 +8,8 @@ final class PostTypes
 {
     public static function register(): void
     {
+        $enable_archives = (bool) apply_filters('medlaw_enable_cpt_archives', false);
+
         $types = array(
             'med_topic' => array(
                 'label' => __('Topics', 'medlaw'),
@@ -47,7 +49,7 @@ final class PostTypes
         );
 
         foreach ($types as $post_type => $cfg) {
-            $has_archive = in_array($post_type, array('med_topic', 'med_product', 'med_injury', 'med_litigation', 'med_update'), true);
+            $has_archive = $enable_archives && in_array($post_type, array('med_topic', 'med_product', 'med_injury', 'med_litigation', 'med_update'), true);
 
             register_post_type(
                 $post_type,

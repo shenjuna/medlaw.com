@@ -1,5 +1,5 @@
-<!-- wp:group {"tagName":"footer","className":"medlaw-site-footer","style":{"spacing":{"padding":{"top":"20px","bottom":"10px","left":"24px","right":"24px"}}},"layout":{"type":"constrained"}} -->
-<footer class="wp-block-group medlaw-site-footer" style="padding-top:20px;padding-right:24px;padding-bottom:10px;padding-left:24px">
+<!-- wp:group {"tagName":"footer","className":"medlaw-site-footer","style":{"spacing":{"padding":{"top":"14px","bottom":"8px","left":"24px","right":"24px"}}},"layout":{"type":"constrained"}} -->
+<footer class="wp-block-group medlaw-site-footer" style="padding-top:14px;padding-right:24px;padding-bottom:8px;padding-left:24px">
   <!-- wp:group {"className":"medlaw-footer-wrap","layout":{"type":"constrained"}} -->
   <div class="wp-block-group medlaw-footer-wrap">
     <!-- wp:group {"className":"medlaw-footer-main","layout":{"type":"constrained"}} -->
@@ -14,25 +14,25 @@
 
           <!-- wp:group {"className":"medlaw-footer-brand-lockup","layout":{"type":"constrained"}} -->
           <div class="wp-block-group medlaw-footer-brand-lockup">
-            <!-- wp:heading {"level":2,"className":"medlaw-footer-title"} -->
-            <h2 class="wp-block-heading medlaw-footer-title">MedLaw Group</h2>
-            <!-- /wp:heading -->
+            <!-- wp:shortcode -->
+            [medlaw_footer_brand_title]
+            <!-- /wp:shortcode -->
 
-            <!-- wp:paragraph {"className":"medlaw-footer-subtitle"} -->
-            <p class="medlaw-footer-subtitle">LEGAL REVIEW &amp; CASE SUPPORT</p>
-            <!-- /wp:paragraph -->
+            <!-- wp:shortcode -->
+            [medlaw_footer_brand_subtitle]
+            <!-- /wp:shortcode -->
           </div>
           <!-- /wp:group -->
         </div>
         <!-- /wp:group -->
 
-        <!-- wp:paragraph {"className":"medlaw-footer-tagline"} -->
-        <p class="medlaw-footer-tagline">Medical-legal information and confidential case review support in English and Chinese.</p>
-        <!-- /wp:paragraph -->
+        <!-- wp:shortcode -->
+        [medlaw_footer_tagline]
+        <!-- /wp:shortcode -->
 
-        <!-- wp:paragraph {"className":"medlaw-footer-cta-wrap"} -->
-        <p class="medlaw-footer-cta-wrap"><a class="medlaw-footer-cta" href="/case-review/">Free Case Review</a></p>
-        <!-- /wp:paragraph -->
+        <!-- wp:shortcode -->
+        [medlaw_footer_cta]
+        <!-- /wp:shortcode -->
       </section>
       <!-- /wp:group -->
 
@@ -47,11 +47,11 @@
           <li><a href="/">Home</a></li>
           <li><a href="/product/">Products</a></li>
           <li><a href="/injury/">Injuries</a></li>
-          <li><a href="/litigation/">Lawsuits &amp; Litigation</a></li>
+          <li><a href="/litigation/">Litigations</a></li>
           <li><a href="/topic/">Topics</a></li>
-          <li><a href="/update/">Resource Center</a></li>
+          <li><a href="/update/">Updates</a></li>
           <li><a href="/case-review/">Case Review</a></li>
-          <li><a href="/about/">About Us</a></li>
+          <li><a href="/about/">About</a></li>
           <li><a href="/site-map/">Site Map</a></li>
         </ul>
         <!-- /wp:list -->
@@ -66,17 +66,17 @@
 
         <!-- wp:group {"className":"medlaw-footer-contact-list","layout":{"type":"constrained"}} -->
         <div class="wp-block-group medlaw-footer-contact-list">
-          <!-- wp:paragraph {"className":"medlaw-footer-contact-item"} -->
-          <p class="medlaw-footer-contact-item"><span class="medlaw-footer-contact-label">Email:</span><a class="medlaw-footer-contact-value" href="mailto:info@medlaw.com">info@medlaw.com</a></p>
-          <!-- /wp:paragraph -->
+          <!-- wp:shortcode -->
+          [medlaw_footer_contact_email]
+          <!-- /wp:shortcode -->
 
-          <!-- wp:paragraph {"className":"medlaw-footer-contact-item"} -->
-          <p class="medlaw-footer-contact-item"><span class="medlaw-footer-contact-label">Phone:</span><a class="medlaw-footer-contact-value" href="tel:+12025550147">+1 (202) 555-0147</a></p>
-          <!-- /wp:paragraph -->
+          <!-- wp:shortcode -->
+          [medlaw_footer_contact_phone]
+          <!-- /wp:shortcode -->
 
-          <!-- wp:paragraph {"className":"medlaw-footer-contact-item"} -->
-          <p class="medlaw-footer-contact-item"><span class="medlaw-footer-contact-label">Address:</span><span class="medlaw-footer-contact-value">San Diego, CA 92130</span></p>
-          <!-- /wp:paragraph -->
+          <!-- wp:shortcode -->
+          [medlaw_footer_contact_address]
+          <!-- /wp:shortcode -->
         </div>
         <!-- /wp:group -->
       </section>
@@ -100,9 +100,9 @@
 
       <!-- wp:group {"className":"medlaw-footer-meta","layout":{"type":"constrained"}} -->
       <div class="wp-block-group medlaw-footer-meta">
-        <!-- wp:paragraph -->
-        <p>© 2026 MedLaw Group. All rights reserved.</p>
-        <!-- /wp:paragraph -->
+        <!-- wp:shortcode -->
+        [medlaw_footer_copyright]
+        <!-- /wp:shortcode -->
 
         <!-- wp:list {"className":"medlaw-footer-legal-links"} -->
         <ul class="wp-block-list medlaw-footer-legal-links">

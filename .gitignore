@@ -4,7 +4,9 @@ node_modules/
 reports/
 
 # WordPress runtime/generated content
-wp-content/plugins/
+wp-content/plugins/*
+!wp-content/plugins/medlaw-editor-controls/
+!wp-content/plugins/medlaw-editor-controls/**
 wp-content/uploads/
 wp-content/upgrade/
 wp-content/cache/

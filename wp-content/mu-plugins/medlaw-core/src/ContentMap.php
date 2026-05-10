@@ -112,6 +112,18 @@ final class ContentMap
             return $actions;
         }
 
+        $elementor_mode = (string) get_post_meta((int) $post->ID, '_elementor_edit_mode', true);
+        if ($elementor_mode === 'builder') {
+            $elementor_url = add_query_arg(
+                array(
+                    'post' => (int) $post->ID,
+                    'action' => 'elementor',
+                ),
+                admin_url('post.php')
+            );
+            $actions['medlaw_edit_elementor'] = '<a href="' . esc_url($elementor_url) . '">' . esc_html__('Edit with Elementor', 'medlaw') . '</a>';
+        }
+
         $url = add_query_arg(
             array(
                 'post_type' => 'page',
@@ -284,7 +296,17 @@ final class ContentMap
         $rows = array();
         foreach ($pages as $page) {
             $mode = self::resolve_editor_mode($page);
-            $guide = self::resolve_mode_guide($mode['key']);
+            $guide = self::resolve_mode_guide($mode['key'], $mode['context']);
+            $elementor_url = '';
+            if ((string) get_post_meta((int) $page->ID, '_elementor_edit_mode', true) === 'builder') {
+                $elementor_url = add_query_arg(
+                    array(
+                        'post' => (int) $page->ID,
+                        'action' => 'elementor',
+                    ),
+                    admin_url('post.php')
+                );
+            }
 
             $rows[] = array(
                 'section' => self::resolve_section_title($page),
@@ -296,6 +318,7 @@ final class ContentMap
                 'edit_here' => $guide['edit_here'],
                 'locked_by_theme' => $guide['locked_by_theme'],
                 'edit_url' => get_edit_post_link($page->ID, 'raw') ?: '',
+                'elementor_url' => $elementor_url,
                 'view_url' => get_permalink($page->ID) ?: '',
             );
         }
@@ -437,6 +460,9 @@ final class ContentMap
             if ((string) $row['edit_url'] !== '') {
                 echo '<a class="button button-small" href="' . esc_url((string) $row['edit_url']) . '">' . esc_html__('Edit', 'medlaw') . '</a>';
             }
+            if ((string) ($row['elementor_url'] ?? '') !== '') {
+                echo '<a class="button button-small button-primary" href="' . esc_url((string) $row['elementor_url']) . '">' . esc_html__('Edit with Elementor', 'medlaw') . '</a>';
+            }
             if ((string) $row['view_url'] !== '') {
                 echo '<a class="button button-small" href="' . esc_url((string) $row['view_url']) . '" target="_blank" rel="noopener noreferrer">' . esc_html__('View', 'medlaw') . '</a>';
             }
@@ -453,6 +479,17 @@ final class ContentMap
      */
     private static function resolve_editor_mode(\WP_Post $post): array
     {
+        $elementor_mode = (string) get_post_meta((int) $post->ID, '_elementor_edit_mode', true);
+        $has_elementor_data = trim((string) get_post_meta((int) $post->ID, '_elementor_data', true)) !== '';
+
+        if ($elementor_mode === 'builder' && $has_elementor_data) {
+            return array(
+                'key' => 'direct-content',
+                'label' => __('Direct Content', 'medlaw'),
+                'context' => 'elementor',
+            );
+        }
+
         $front_page_id = (int) get_option('page_on_front');
         $posts_page_id = (int) get_option('page_for_posts');
         $template = get_page_template_slug($post->ID);
@@ -499,7 +536,7 @@ final class ContentMap
     /**
      * @return array{edit_here: string, locked_by_theme: string}
      */
-    private static function resolve_mode_guide(string $mode_key): array
+    private static function resolve_mode_guide(string $mode_key, string $mode_context = ''): array
     {
         if ($mode_key === 'template-driven') {
             return array(
@@ -519,6 +556,13 @@ final class ContentMap
             return array(
                 'edit_here' => __('Edit posts inside the linked post type list.', 'medlaw'),
                 'locked_by_theme' => __('Archive shell and navigation modules are template-driven.', 'medlaw'),
+            );
+        }
+
+        if ($mode_context === 'elementor') {
+            return array(
+                'edit_here' => __('Use "Edit with Elementor" for click-to-edit text and sections (WYSIWYG).', 'medlaw'),
+                'locked_by_theme' => __('Global header/footer shell and design tokens remain shared for consistency.', 'medlaw'),
             );
         }
 
